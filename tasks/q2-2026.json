@@ -1,0 +1,885 @@
+[
+  {
+    "task_id": "TikiTribe-claude-secure-coding-rules",
+    "task_input": {
+      "repo": "TikiTribe/claude-secure-coding-rules",
+      "repo_url": "https://github.com/TikiTribe/claude-secure-coding-rules",
+      "base_sha": "f644d862f89f926537591d64439c067b1e066ffe",
+      "base_tag": "f644d86",
+      "primary_language": "python",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.1077,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "future-architect-uzomuzo-oss",
+    "task_input": {
+      "repo": "future-architect/uzomuzo-oss",
+      "repo_url": "https://github.com/future-architect/uzomuzo-oss",
+      "base_sha": "f57b85d1e1b5f7df416eeb9b7f096f69efbec217",
+      "base_tag": "f57b85d",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.7399,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "mksglu-context-mode",
+    "task_input": {
+      "repo": "mksglu/context-mode",
+      "repo_url": "https://github.com/mksglu/context-mode",
+      "base_sha": "00aa039e0f3a69dee3ed56b5ed1afd9cdacb9a47",
+      "base_tag": "00aa039",
+      "primary_language": "typescript",
+      "secondary_languages": [
+        "javascript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.4623,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "e2b-dev-E2B",
+    "task_input": {
+      "repo": "e2b-dev/E2B",
+      "repo_url": "https://github.com/e2b-dev/E2B",
+      "base_sha": "e3092d5719adaf6058817d3a995507f22579e3af",
+      "base_tag": "e3092d5",
+      "primary_language": "python",
+      "secondary_languages": [
+        "typescript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.005,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "ruvnet-RuVector",
+    "task_input": {
+      "repo": "ruvnet/RuVector",
+      "repo_url": "https://github.com/ruvnet/RuVector",
+      "base_sha": "ef5274c29285a1967175862d0ebd1b19de329405",
+      "base_tag": "ef5274c",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.4426,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "link-assistant-hive-mind",
+    "task_input": {
+      "repo": "link-assistant/hive-mind",
+      "repo_url": "https://github.com/link-assistant/hive-mind",
+      "base_sha": "73e8666945e3acef0e3f55cc694cc635eee46db0",
+      "base_tag": "v1.69.1",
+      "primary_language": "javascript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.3853,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "langwatch-langwatch",
+    "task_input": {
+      "repo": "langwatch/langwatch",
+      "repo_url": "https://github.com/langwatch/langwatch",
+      "base_sha": "a76d6dda550b31db44346845bcca51a00e7ddbbb",
+      "base_tag": "a76d6dd",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.1033,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "bobmatnyc-claude-mpm",
+    "task_input": {
+      "repo": "bobmatnyc/claude-mpm",
+      "repo_url": "https://github.com/bobmatnyc/claude-mpm",
+      "base_sha": "f41b249a1a47ca5f39baec92b7f736fdfd322cb9",
+      "base_tag": "f41b249",
+      "primary_language": "python",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.7154,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "NikolayS-rpg",
+    "task_input": {
+      "repo": "NikolayS/rpg",
+      "repo_url": "https://github.com/NikolayS/rpg",
+      "base_sha": "7f93ce3ce6fbda43ec307cccfd6d7c567789241c",
+      "base_tag": "7f93ce3",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.752,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "team-attention-tide",
+    "task_input": {
+      "repo": "team-attention/tide",
+      "repo_url": "https://github.com/team-attention/tide",
+      "base_sha": "611a7f00daa4e4e5c96b0c197161ea0e4695cfae",
+      "base_tag": "v0.51.32",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.6637,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "JordanCoin-codemap",
+    "task_input": {
+      "repo": "JordanCoin/codemap",
+      "repo_url": "https://github.com/JordanCoin/codemap",
+      "base_sha": "8e0735c324fdb92733101c87807c3bb34816609a",
+      "base_tag": "v4.1.6",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.371,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "coasys-ad4m",
+    "task_input": {
+      "repo": "coasys/ad4m",
+      "repo_url": "https://github.com/coasys/ad4m",
+      "base_sha": "ef99d025ae2df0abb710b9ebb489102d7ee8001a",
+      "base_tag": "ef99d02",
+      "primary_language": "javascript",
+      "secondary_languages": [
+        "rust",
+        "typescript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0218,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "yoshiko-pg-difit",
+    "task_input": {
+      "repo": "yoshiko-pg/difit",
+      "repo_url": "https://github.com/yoshiko-pg/difit",
+      "base_sha": "e4edf6f2b411858b64d1e7dc9814bea28331fccd",
+      "base_tag": "e4edf6f",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.3263,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "brycewang-stanford-StatsPAI",
+    "task_input": {
+      "repo": "brycewang-stanford/StatsPAI",
+      "repo_url": "https://github.com/brycewang-stanford/StatsPAI",
+      "base_sha": "9c30584426c5c461cf49bc6da7ce1aebeab365ec",
+      "base_tag": "9c30584",
+      "primary_language": "python",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8345,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "trailofbits-skills",
+    "task_input": {
+      "repo": "trailofbits/skills",
+      "repo_url": "https://github.com/trailofbits/skills",
+      "base_sha": "a56045e9ae00b3506cacefea0f672aab0a1a6e3c",
+      "base_tag": "a56045e",
+      "primary_language": "python",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.823,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "LPilic-n8n-library",
+    "task_input": {
+      "repo": "LPilic/n8n-library",
+      "repo_url": "https://github.com/LPilic/n8n-library",
+      "base_sha": "22f219d01b8b81b5069415f2c9ebf55c2e241172",
+      "base_tag": "22f219d",
+      "primary_language": "javascript",
+      "secondary_languages": [
+        "typescript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.891,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "garrytan-gbrain",
+    "task_input": {
+      "repo": "garrytan/gbrain",
+      "repo_url": "https://github.com/garrytan/gbrain",
+      "base_sha": "410c6978a4dcc0abea336ef1b80b4792206955ab",
+      "base_tag": "410c697",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.817,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "DataDog-datadog-ci",
+    "task_input": {
+      "repo": "DataDog/datadog-ci",
+      "repo_url": "https://github.com/DataDog/datadog-ci",
+      "base_sha": "0523d6d35c8c6619c7a71dc3d37f77b8dd6fd0f7",
+      "base_tag": "0523d6d",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0035,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "temm1e-labs-temm1e",
+    "task_input": {
+      "repo": "temm1e-labs/temm1e",
+      "repo_url": "https://github.com/temm1e-labs/temm1e",
+      "base_sha": "b65a325c7d221b95f8f635ae70fc102defad0a70",
+      "base_tag": "v5.6.0",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.9378,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "layer-3-nitrolite",
+    "task_input": {
+      "repo": "layer-3/nitrolite",
+      "repo_url": "https://github.com/layer-3/nitrolite",
+      "base_sha": "b76fd48e0ea436a80d3836cd253f56a90deb07f5",
+      "base_tag": "b76fd48",
+      "primary_language": "go",
+      "secondary_languages": [
+        "typescript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0095,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "Termix-SSH-Termix",
+    "task_input": {
+      "repo": "Termix-SSH/Termix",
+      "repo_url": "https://github.com/Termix-SSH/Termix",
+      "base_sha": "ada8a268bb1089a9be2967bfd3e454cc983f026a",
+      "base_tag": "ada8a26",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0455,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "sinelaw-fresh",
+    "task_input": {
+      "repo": "sinelaw/fresh",
+      "repo_url": "https://github.com/sinelaw/fresh",
+      "base_sha": "50ad70e1e9c80f10f8e554df7c25d019a028a28c",
+      "base_tag": "50ad70e",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.2651,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "agentic-research-mache",
+    "task_input": {
+      "repo": "agentic-research/mache",
+      "repo_url": "https://github.com/agentic-research/mache",
+      "base_sha": "ee12dab4061d1baff12549ec3e6fa0231457c8ab",
+      "base_tag": "ee12dab",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.1686,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "BoundaryML-baml",
+    "task_input": {
+      "repo": "BoundaryML/baml",
+      "repo_url": "https://github.com/BoundaryML/baml",
+      "base_sha": "92ba554c3f46fda93cbf7e7992c91f280e7ade85",
+      "base_tag": "92ba554",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0212,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "truecourse-ai-truecourse",
+    "task_input": {
+      "repo": "truecourse-ai/truecourse",
+      "repo_url": "https://github.com/truecourse-ai/truecourse",
+      "base_sha": "e7b145d4fbd2ec71b3f2df11e5e23d45777360cf",
+      "base_tag": "e7b145d",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8851,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "davetashner-stringer",
+    "task_input": {
+      "repo": "davetashner/stringer",
+      "repo_url": "https://github.com/davetashner/stringer",
+      "base_sha": "1d3c7e354edb1179210e59cfa660c98c319652c2",
+      "base_tag": "v1.8.1",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8098,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "OpenAgentsInc-openagents",
+    "task_input": {
+      "repo": "OpenAgentsInc/openagents",
+      "repo_url": "https://github.com/OpenAgentsInc/openagents",
+      "base_sha": "259b9891d92fd45a5785df3f599ac4b4b7fabcbf",
+      "base_tag": "259b989",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.2248,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "spider-rs-spider",
+    "task_input": {
+      "repo": "spider-rs/spider",
+      "repo_url": "https://github.com/spider-rs/spider",
+      "base_sha": "37864b48321522b7ee5d6e1a001aa753873c20d6",
+      "base_tag": "37864b4",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.2558,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "armelhbobdad-bmad-module-skill-forge",
+    "task_input": {
+      "repo": "armelhbobdad/bmad-module-skill-forge",
+      "repo_url": "https://github.com/armelhbobdad/bmad-module-skill-forge",
+      "base_sha": "1f19fe70500344b478078bbb391815eb60c07187",
+      "base_tag": "v1.4.1",
+      "primary_language": "python",
+      "secondary_languages": [
+        "javascript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.6744,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "hang-in-tunaFlow",
+    "task_input": {
+      "repo": "hang-in/tunaFlow",
+      "repo_url": "https://github.com/hang-in/tunaFlow",
+      "base_sha": "1c6dfd75ccc05ba57960c46fb45d105b3b09e237",
+      "base_tag": "v0.1.8-beta-3",
+      "primary_language": "rust",
+      "secondary_languages": [
+        "typescript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8445,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "Zipstack-visitran",
+    "task_input": {
+      "repo": "Zipstack/visitran",
+      "repo_url": "https://github.com/Zipstack/visitran",
+      "base_sha": "fc00c46deada701e3ee056c97f1275e547d36724",
+      "base_tag": "fc00c46",
+      "primary_language": "python",
+      "secondary_languages": [
+        "javascript"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.4909,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "affaan-m-everything-claude-code",
+    "task_input": {
+      "repo": "affaan-m/everything-claude-code",
+      "repo_url": "https://github.com/affaan-m/everything-claude-code",
+      "base_sha": "841beea45cb25ba51f29fa45b7e272938d19b80a",
+      "base_tag": "841beea",
+      "primary_language": "javascript",
+      "secondary_languages": [
+        "rust"
+      ],
+      "is_multilingual": true
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0522,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "formatjs-formatjs",
+    "task_input": {
+      "repo": "formatjs/formatjs",
+      "repo_url": "https://github.com/formatjs/formatjs",
+      "base_sha": "f70bb202d43c36daa461458cd5f86213541d11d9",
+      "base_tag": "f70bb20",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0254,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "metacraft-labs-codetracer",
+    "task_input": {
+      "repo": "metacraft-labs/codetracer",
+      "repo_url": "https://github.com/metacraft-labs/codetracer",
+      "base_sha": "757b0b99371fa29d00885baffe465163c79ef6ab",
+      "base_tag": "757b0b9",
+      "primary_language": "rust",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.3905,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "nkmr-jp-prompt-line",
+    "task_input": {
+      "repo": "nkmr-jp/prompt-line",
+      "repo_url": "https://github.com/nkmr-jp/prompt-line",
+      "base_sha": "b619e7d04145f0ad90e554187a04415b526f9ebf",
+      "base_tag": "prompt-line-v0.36.2",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.688,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "shinpr-agentic-code",
+    "task_input": {
+      "repo": "shinpr/agentic-code",
+      "repo_url": "https://github.com/shinpr/agentic-code",
+      "base_sha": "653d1d672a014bed694b361faf90565ac3587d0f",
+      "base_tag": "v0.7.0",
+      "primary_language": "javascript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.5769,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "valon-technologies-gestalt",
+    "task_input": {
+      "repo": "valon-technologies/gestalt",
+      "repo_url": "https://github.com/valon-technologies/gestalt",
+      "base_sha": "9f1839d213c51052b9f3694ca09e09145858a81a",
+      "base_tag": "9f1839d",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.3059,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "sinewaveai-agent-security-scanner-mcp",
+    "task_input": {
+      "repo": "sinewaveai/agent-security-scanner-mcp",
+      "repo_url": "https://github.com/sinewaveai/agent-security-scanner-mcp",
+      "base_sha": "a81a00ee96fed65740907ea41c53e695775ad8ec",
+      "base_tag": "v4.3.0",
+      "primary_language": "javascript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.248,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "docker-mcp-gateway",
+    "task_input": {
+      "repo": "docker/mcp-gateway",
+      "repo_url": "https://github.com/docker/mcp-gateway",
+      "base_sha": "b46ac896505da28d66eadf941be7979022d16e84",
+      "base_tag": "v0.42.1",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0519,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "TheArchitectit-agent-guardrails-template",
+    "task_input": {
+      "repo": "TheArchitectit/agent-guardrails-template",
+      "repo_url": "https://github.com/TheArchitectit/agent-guardrails-template",
+      "base_sha": "187fc3403078c83b5db7d201a0804dbd6735328b",
+      "base_tag": "187fc34",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.5357,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "nyxCore-Systems-ckb",
+    "task_input": {
+      "repo": "nyxCore-Systems/ckb",
+      "repo_url": "https://github.com/nyxCore-Systems/ckb",
+      "base_sha": "3de722363e9a1110ea3ee5c46245c053b436c61c",
+      "base_tag": "v9.2.0",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.7263,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "adcontextprotocol-adcp",
+    "task_input": {
+      "repo": "adcontextprotocol/adcp",
+      "repo_url": "https://github.com/adcontextprotocol/adcp",
+      "base_sha": "6fa4c13c2a0e3b449fc5819e44e0f67ad8fab453",
+      "base_tag": "6fa4c13",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8196,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "davila7-claude-code-templates",
+    "task_input": {
+      "repo": "davila7/claude-code-templates",
+      "repo_url": "https://github.com/davila7/claude-code-templates",
+      "base_sha": "a5630fa973900cfd4c1a09f3f37943019e967476",
+      "base_tag": "a5630fa",
+      "primary_language": "python",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.4012,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "boshu2-agentops",
+    "task_input": {
+      "repo": "boshu2/agentops",
+      "repo_url": "https://github.com/boshu2/agentops",
+      "base_sha": "d34285d7716378e51da11aa87894b59e10259e5c",
+      "base_tag": "d34285d",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0118,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "stars"
+    }
+  },
+  {
+    "task_id": "FortiumPartners-ai-mesh",
+    "task_input": {
+      "repo": "FortiumPartners/ai-mesh",
+      "repo_url": "https://github.com/FortiumPartners/ai-mesh",
+      "base_sha": "e94caa01547e84737aa387584dee5dcbe99f9e56",
+      "base_tag": "e94caa0",
+      "primary_language": "javascript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.8101,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "recency"
+    }
+  },
+  {
+    "task_id": "openclaw-openclaw",
+    "task_input": {
+      "repo": "openclaw/openclaw",
+      "repo_url": "https://github.com/openclaw/openclaw",
+      "base_sha": "2d72566fa133a1958f04e812d0363ad670edbf1e",
+      "base_tag": "2d72566f",
+      "primary_language": "typescript",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "low",
+      "expected_ai_ratio_at_discovery": 0.0113,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "anchor"
+    }
+  },
+  {
+    "task_id": "tomasz-tomczyk-crit",
+    "task_input": {
+      "repo": "tomasz-tomczyk/crit",
+      "repo_url": "https://github.com/tomasz-tomczyk/crit",
+      "base_sha": "96296c54706a63b0755e997c0cbf65a62cb480ec",
+      "base_tag": "96296c5",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "high",
+      "expected_ai_ratio_at_discovery": 0.7589,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "anchor"
+    }
+  },
+  {
+    "task_id": "lHumaNl-EchoWarp",
+    "task_input": {
+      "repo": "lHumaNl/EchoWarp",
+      "repo_url": "https://github.com/lHumaNl/EchoWarp",
+      "base_sha": "82e6f010a53cb6b4b91866bd245709694139fc56",
+      "base_tag": "0.9.1",
+      "primary_language": "go",
+      "secondary_languages": [],
+      "is_multilingual": false
+    },
+    "ground_truth": {
+      "expected_ai_bucket": "mid",
+      "expected_ai_ratio_at_discovery": 0.3956,
+      "discovered_at": "2026-05-09T04:48:00Z",
+      "selection_signal": "anchor"
+    }
+  }
+]
